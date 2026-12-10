@@ -4,13 +4,8 @@
   "defaultProvider": "openai-codex",
   "defaultModel": "gpt-6.1-terra",
   "enabledModels": [
-    "openai-codex/gpt-*",
     "openrouter/openai/gpt-*",
-    "openrouter/google/*",
-    "opencode-go/claude-haiku-5-5",
-    "opencode-go/deepseek-v4.1-flash",
-    "opencode-go/qwen3.8-flash",
-    "opencode-go/qwen3.8-max"
+    "openrouter/google/*"
   ],
   "packages": [
     "npm:pi-mcp-adapter@2.33.0",
