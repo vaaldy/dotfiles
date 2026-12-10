@@ -23,6 +23,10 @@ nvim/.config/nvim/plugin/
 *.jks
 *.keystore
 
+# Herdr-generated mod editor files
+herdr/.config/herdr-app/mods/*/gpui-kit.d.ts
+herdr/.config/herdr-app/mods/*/jsconfig.json
+
 # Pi credentials and runtime state
 pi/.pi/agent/auth.json
 pi/.pi/agent/models-store.json
