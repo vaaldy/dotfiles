@@ -1,16 +1,13 @@
 {
   "lastChangelogVersion": "1.5.0",
   "theme": "tokyo-night",
-  "defaultProvider": "openai-codex",
-  "defaultModel": "gpt-6.1-terra",
+  "defaultProvider": "claude-bridge",
+  "defaultModel": "claude-opus-5-5",
   "enabledModels": [
+    "claude-bridge/*",
     "openai-codex/gpt-*",
     "openrouter/openai/gpt-*",
-    "openrouter/google/*",
-    "opencode-go/claude-haiku-5-5",
-    "opencode-go/deepseek-v4.1-flash",
-    "opencode-go/qwen3.8-flash",
-    "opencode-go/qwen3.8-max"
+    "openrouter/google/*"
   ],
   "packages": [
     "npm:pi-mcp-adapter@2.33.0",
@@ -24,7 +21,9 @@
     {
       "source": "npm:pi-jev",
       "extensions": []
-    }
+    },
+    "npm:pi-model-system-prompt@0.2.1",
+    "npm:pi-claude-bridge"
   ],
   "npmCommand": [
     "npm",
@@ -40,33 +39,45 @@
       },
       "openai-codex/gpt-6.1-terra": {
         "reserveTokens": 650000
+      },
+      "google/gemini-4-argon": {
+        "reserveTokens": 648576
+      },
+      "openrouter/google/gemini-4-argon": {
+        "reserveTokens": 648576
+      },
+      "opencode-go/gemini-4-argon": {
+        "reserveTokens": 648576
       }
     }
   },
   "subagents": {
-    "defaultModel": "opencode-go/claude-haiku-5-5",
+    "defaultModel": "claude-bridge/claude-haiku-5-5",
     "agentOverrides": {
       "scout": {
-        "model": "openai-codex/gpt-6.1-terra",
+        "model": "claude-bridge/claude-haiku-5-5",
         "thinking": "medium",
         "defaultContext": "fresh"
       },
       "researcher": {
-        "model": "openai-codex/gpt-6.1-terra",
+        "model": "claude-bridge/claude-haiku-5-5",
         "thinking": "medium",
         "defaultContext": "fresh"
       },
       "reviewer": {
-        "model": "openai-codex/gpt-6.1-terra",
+        "model": "claude-bridge/claude-haiku-5-5",
         "thinking": "medium",
         "defaultContext": "fresh"
       },
       "evidence-auditor": {
-        "model": "openai-codex/gpt-6.1-terra",
+        "model": "claude-bridge/claude-haiku-5-5",
         "thinking": "high",
         "defaultContext": "fresh"
       }
-    }
+    },
+    "defaultSubagentOnlyExtensions": [
+      "~/.pi/agent/npm/node_modules/pi-model-system-prompt/index.ts"
+    ]
   },
   "hideThinkingBlock": true,
   "outputPad": 0,

@@ -67,7 +67,7 @@ Common fields (omit only what genuinely does not apply; use `null` rather than i
   "lane": {"key": "P3-quick", "branch": "sim/cfd-schemes-v1/P3-quick", "worktree": "managed"},
   "hypothesis": "QUICK upwind-biased scheme, third-order on uniform grids, with a limiter for monotonicity",
   "premise": {"mechanism": "QUICK interpolation", "domain": "incompressible, Peclet < 2 cells", "reference": "<paper/spec>", "expected_effect": "accuracy ~ CD on smooth flow, better on upwind-biased transport"},
-  "models": {"implement": "openai-codex/gpt-6.1-sol", "review": "opencode-go/deepseek-v4.1-flash"},
+  "models": {"implement": "openai-codex/gpt-6.1-sol", "review": "claude-bridge/claude-haiku-5-5"},
   "runs": {"implement_run": "<run-id>", "review_run": "<run-id>"},
   "commands": [{"cmd": "python -m pytest tests/schemes -q", "exit": 0, "duration_s": 41.2}],
   "metrics": {"frozen_cases": {"case-a": {"baseline": 0.031, "candidate": 0.033, "direction": "lower"}}},

@@ -3,7 +3,7 @@ name: data-auditor
 description: Focused read-only data audit using Python or repository analysis tools
 advertise: true
 tools: read, grep, find, ls, bash
-model: opencode-go/deepseek-v4.1-flash
+model: claude-bridge/claude-haiku-5-5
 thinking: medium
 systemPromptMode: replace
 inheritProjectContext: true

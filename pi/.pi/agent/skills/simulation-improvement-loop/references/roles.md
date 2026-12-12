@@ -83,7 +83,7 @@ the supervisor decides.
 
 Tiers, not IDs, are the portable contract. Current deployment preferences (2026-10):
 implement on `openai-codex/gpt-6.1-sol`; review on a good flash tier such as Gemini
-(Argon) flash, `opencode-go/deepseek-v4.1-flash`, or `opencode-go/qwen3.8-flash`; sensitive
+(Argon) flash, `claude-bridge/claude-haiku-5-5`; sensitive
 review on `openai-codex/gpt-6.1-sol:low`. Top-reasoning tiers are cost-checked with the
 user before use.
 

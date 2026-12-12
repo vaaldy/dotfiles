@@ -47,7 +47,7 @@ Before implementation, inspect relevant Markdown in the repository-root `prompts
 
 ## Subagent routing
 
-Prefer `opencode-go/claude-haiku-5-5` for bounded execution of prepared scripts and commands, including explicitly scoped small modifications. Prefer `openai-codex/gpt-6.1-terra` for longer-horizon work, repository mapping, research, analysis, and independent review. Select the model explicitly for each launch. Qwen and DeepSeek remain available for manual experimentation, not default routing. Keep this policy shared across systems.
+Prefer `claude-bridge/claude-haiku-5-5` for bounded execution of prepared scripts and commands, including explicitly scoped small modifications. Prefer `claude-bridge/claude-opus-5-5` for longer-horizon work, repository mapping, research, analysis, and independent review. Select the model explicitly for each launch. Qwen and DeepSeek remain available for manual experimentation, not default routing. Keep this policy shared across systems.
 
 The frontier parent designs and writes the implementation, run scripts, analysis, and checks first. Give Haiku runners exact commands, inputs, isolated output paths, expected artifacts, and exit-status checks. Runners execute and monitor prepared code, verify outputs, and make only explicitly authorized surgical fixes; escalate design changes or unclear failures to the parent. Do not hand runners open-ended implementation or analysis design.
 
