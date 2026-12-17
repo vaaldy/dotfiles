@@ -145,8 +145,10 @@ binds {
     Mod+T                               { toggle-window-floating; }
     Mod+F                               { maximize-column; }
     Mod+Shift+F                         { fullscreen-window; }
+    Mod+Alt+F                           { spawn-sh "noctalia msg bar-toggle && niri msg action toggle-windowed-fullscreen"; } // game mode: no bar, fake fullscreen, floating PiP stays on top
     Mod+W                               { toggle-column-tabbed-display; }
     Mod+M                               { maximize-window-to-edges; }
+    Mod+Shift+O                         repeat=false hotkey-overlay-title="Toggle Window Transparency" { toggle-window-rule-opacity; }
 
     // ─── Screenshots ───
     CTRL+Shift+1                        { screenshot; }

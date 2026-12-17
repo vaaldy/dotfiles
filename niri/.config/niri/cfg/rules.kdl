@@ -62,9 +62,25 @@
 
     // if you use steam you will probably like these
     window-rule {
-        match app-id="steam"
+        match app-id="^steam$"
         exclude title=r#"^[Ss]team$"#
         open-floating true
+    }
+
+    // PoE2: edge-to-edge maximized instead of fullscreen, so floating PiP stays visible.
+    window-rule {
+        match app-id="^steam_app_2694490$"
+        open-fullscreen false
+        open-maximized-to-edges true
+    }
+
+    // Brave Picture-in-Picture: float above everything.
+    window-rule {
+        match app-id="^brave-browser$" title="^Picture in picture$"
+        open-floating true
+        open-focused false
+        opacity 1.0
+        default-floating-position x=20 y=20 relative-to="top-right"
     }
 
     window-rule {
