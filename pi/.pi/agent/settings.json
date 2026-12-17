@@ -1,5 +1,5 @@
 {
-  "lastChangelogVersion": "1.4.0",
+  "lastChangelogVersion": "1.10.0",
   "theme": "tokyo-night",
   "defaultProvider": "claude-bridge",
   "defaultModel": "claude-opus-5-5",
@@ -23,6 +23,10 @@
     },
     "npm:pi-model-system-prompt@0.2.1",
     "npm:pi-claude-bridge"
+  ],
+  "npmCommand": [
+    "npm",
+    "--allow-remote=all"
   ],
   "subagents": {
     "defaultModel": "claude-bridge/claude-haiku-5-5",
@@ -53,5 +57,14 @@
     ]
   },
   "hideThinkingBlock": true,
-  "outputPad": 0
+  "outputPad": 0,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-mcp-adapter@2.33.0\",\"scope\":\"user\"}": "2.33.0",
+    "{\"source\":\"npm:pi-smart-compact\",\"scope\":\"user\"}": "10.7.3",
+    "{\"source\":\"npm:pi-studio\",\"scope\":\"user\"}": "0.11.19",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:pi-annotate\",\"scope\":\"user\"}": "0.5.2",
+    "{\"source\":\"npm:pi-jev\",\"scope\":\"user\"}": "0.8.0"
+  }
 }
