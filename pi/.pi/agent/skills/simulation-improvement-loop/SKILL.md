@@ -83,7 +83,7 @@ acceptance needed before dependent work in a real review/prerequisite command ga
 the scheduler does not wait for later chat verdicts. Record each repository's owner,
 allowed source paths and pinned producer-to-consumer artifact contract before launch.
 
-After interruption or Nunc compaction, recover the same run and plan, inspect the
+After interruption or compaction, recover the same run and plan, inspect the
 ledger, receipts and live workers, and retain the original deadline. Never relaunch an
 uncertain command, clear sealed evidence, or retry a failed phase in place. An allowed
 rework needs a separately budgeted correction phase/run; a failed gate stops new
