@@ -67,7 +67,7 @@ Ask the owning agent for upstream changes rather than patching another repositor
 from a consumer lane. Reserve shared ports, databases, containers and mutable artifacts
 separately: this run's canonical worktree checks do not coordinate other runs or
 sessions. Children receive compact evidence contracts, not assumed access to the
-parent's Nunc memory. Follow shared `APPEND_SYSTEM.md` for model routing and parent
+parent's context. Follow shared `APPEND_SYSTEM.md` for model routing and parent
 versus prepared-command runner responsibilities.
 
 A durable `PASS` is a command/evidence verdict, not an automatic domain-correctness or

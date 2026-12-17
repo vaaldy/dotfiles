@@ -306,14 +306,14 @@ node "$HOME/.pi/agent/scripts/durable-loop/runner.mjs" run \
 
 ### Recover the same Pi Durable run after interruption or compaction
 
-Nunc retains the goal, remaining acceptance conditions, exact run/plan/worktree paths,
+Record the goal, remaining acceptance conditions, exact run/plan/worktree paths,
 artifact identities and last observed status. That status is a dated observation, not
 permission to repeat work. After resuming the supervisor, inspect the live workers,
 ledger, receipts and recorded process identities before acting.
 
 ```mermaid
 flowchart TD
-    R["Resume project session<br/>Nunc supplies run and plan pointers"]
+    R["Resume project session<br/>recover run and plan pointers"]
     I["Inspect supervisor lock, live workers<br/>ledger, receipts and process identities"]
     L{"Old supervisor still live?"}
     H["Keep the existing supervisor<br/>do not unlock or start another"]

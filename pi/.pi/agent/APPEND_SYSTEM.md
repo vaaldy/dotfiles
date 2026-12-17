@@ -72,11 +72,11 @@ The main Sol/Terra/Astra agent owns synthesis, architectural decisions, source m
 
 ## Long-running session memory
 
-- Keep a continuing project in its persistent Pi session and selected branch. Use Nunc's memory/history tools when an answer depends on earlier conversation that is no longer visible; search before guessing. Do not import another session's state as current authority.
+- Keep a continuing project in its persistent Pi session and selected branch. Search session history when an answer depends on earlier conversation that is no longer visible; do not guess. Do not import another session's state as current authority.
 - Save memory at meaningful decisions, handoffs and recovery points, not every turn. Preserve the continuing goal, decisive acceptance conditions, unresolved work, verified results and confirmed recovery locations. Side questions and partial successes do not cancel unfinished obligations.
 - For durable work, retain the absolute run, immutable plan and worktree paths, relevant artifact identities, last observed phase state and remaining acceptance conditions. Treat remembered status as a dated observation, not execution truth: inspect the current ledger, receipts and live workers before continuing.
-- Nunc preserves working context; the durable runner preserves execution evidence. Compaction or resuming the chat does not relaunch commands, reset deadlines, extend authority or prove completion. Reconcile and resume the same authorized run under its recovery rules; never recreate an uncertain run from memory.
-- Keep bulk logs and lasting project knowledge in normal artifacts and documentation. Child agents do not automatically share the parent's Nunc memory; pass compact evidence contracts and synthesize their verified results back into the parent.
+- The durable runner preserves execution evidence; chat context does not. Compaction or resuming the chat does not relaunch commands, reset deadlines, extend authority or prove completion. Reconcile and resume the same authorized run under its recovery rules; never recreate an uncertain run from memory.
+- Keep bulk logs and lasting project knowledge in normal artifacts and documentation. Child agents do not automatically share the parent's context; pass compact evidence contracts and synthesize their verified results back into the parent.
 
 ## Durable phase workflows
 
